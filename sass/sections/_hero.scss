@@ -1,0 +1,67 @@
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 832px;
+  padding: 120px 0 80px;
+  background-image: url("../img/Rectangle.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-content {
+    max-width: 750px;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .hero-title {
+    margin-bottom: 35px;
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .hero-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 185px;
+    min-height: 42px;
+    padding: 10px 25px;
+    border-radius: 30px;
+    background-color: #4985f5;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: #2868df;
+    }
+  }
+}
