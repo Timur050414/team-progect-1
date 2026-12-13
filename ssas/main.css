@@ -22,4 +22,8 @@ img {
 
 h1, h2, h3, p {
   margin: 0;
+}
+
+.project__title {
+  text-align: center;
 }/*# sourceMappingURL=main.css.map */
